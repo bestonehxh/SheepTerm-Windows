@@ -1,6 +1,6 @@
 # SheepTerm for Windows
 
-A native terminal client for network engineers: **SSH, Telnet, serial consoles and local shells** in tabs and split panes, with per-vendor
+A native terminal client: **SSH, Telnet, serial consoles and local shells** in tabs and split panes, with per-vendor
 output highlighting, file transfer, Ping, device web UIs, saved hosts, snippets, session logs and optional end-to-end encrypted sync through *your own* Google Drive.
 It is the Windows sibling of [SheepTerm for macOS](https://github.com/bestonehxh/SheepTerm) and shares its terminal emulator and SSH client.
 
